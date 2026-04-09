@@ -1,0 +1,213 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetFood - Nutrición para tu mejor amigo</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        /* Secciones */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+
+        #inicio {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Tabla de Precios */
+        .precio-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .precio-tag {
+            font-size: 1.5rem;
+            color: #e67e22;
+            font-weight: bold;
+        }
+
+        /* Formulario de Ventas */
+        form {
+            max-width: 500px;
+            margin: auto;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><strong>🐾 PetFood Express</strong></div>
+            <a href="#inicio">Inicio</a>
+            <a href="#precios">Precios</a>
+            <a href="#ventas">Ventas</a>
+            <a href="#lugares">Lugares</a>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h1>Alimento Premium para tus Mascotas</h1>
+        <p>Calidad nutricional directo a tu puerta.</p>
+    </section>
+
+    <section id="precios">
+        <h2>Nuestros Productos</h2>
+        <div class="precio-container">
+            <div class="card">
+                <h3>Cachorros (Pro)</h3>
+                <p>Bolsa de 10kg</p>
+                <p class="precio-tag">$25.00</p>
+                <p>Ideal para crecimiento fuerte.</p>
+            </div>
+            <div class="card">
+                <h3>Adultos Mix</h3>
+                <p>Bolsa de 15kg</p>
+                <p class="precio-tag">$35.00</p>
+                <p>Equilibrio y energía diaria.</p>
+            </div>
+            <div class="card">
+                <h3>Línea Gatos</h3>
+                <p>Bolsa de 5kg</p>
+                <p class="precio-tag">$18.00</p>
+                <p>Control de pH y salud urinaria.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ventas">
+        <h2>Realiza tu Pedido</h2>
+        <form>
+            <label>Nombre Completo</label>
+            <input type="text" placeholder="Tu nombre" required>
+            
+            <label>Producto de Interés</label>
+            <select>
+                <option>Cachorros (Pro)</option>
+                <option>Adultos Mix</option>
+                <option>Línea Gatos</option>
+            </select>
+
+            <label>Dirección de Entrega</label>
+            <input type="text" placeholder="Calle, número y ciudad" required>
+
+            <button type="submit">Enviar Pedido por WhatsApp</button>
+        </form>
+    </section>
+
+    <section id="lugares">
+        <h2>Zonas de Entrega</h2>
+        <p>Repartimos de lunes a sábado en las siguientes áreas:</p>
+        <ul style="list-style: none; padding: 0;">
+            <li>📍 Zona Norte - Centro</li>
+            <li>📍 Zona Sur - Residencial</li>
+            <li>📍 Envíos a Provincias (vía encomienda)</li>
+        </ul>
+        <div style="background: #eee; height: 200px; display: flex; align-items: center; justify-content: center; margin-top: 20px;">
+            [Aquí puedes insertar un mapa de Google Maps]
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 PetFood Express - ¡Cuidamos a los que más quieres!</p>
+    </footer>
+
+</body>
+</html>
